@@ -2,7 +2,7 @@ from the authour ~Aisha jamadar
 This a intermidate project create for demonstration of concepts like :
 python basic :- dictoray loops ...
 mysql connectivity with pyuthon 
-creating gui using oopm and python Tkinter(library)
+creating gui using oop(class and object) and python Tkinter(library)
 
 
 Technologies required 
